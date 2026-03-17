@@ -1,0 +1,24 @@
+# Core
+streamlit>=1.32.0
+pyyaml>=6.0.1
+
+# PDF Parsing
+pdfplumber>=0.10.3
+PyMuPDF>=1.23.0
+
+# Embeddings (local)
+sentence-transformers>=2.6.0
+
+# Vector DB
+chromadb==0.6.3
+
+# LLM / LangChain
+langchain>=0.1.12
+langchain-community>=0.0.29
+openai>=1.14.0
+
+# Utilities
+numpy>=1.26.0
+pandas>=2.2.0
+tabulate>=0.9.0
+tqdm>=4.66.0

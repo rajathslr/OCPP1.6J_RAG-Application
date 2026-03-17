@@ -1,0 +1,30 @@
+pdf:
+  path: "data/ocpp_1.6j.pdf"
+
+chunking:
+  strategy: "structural"        # Options: fixed | recursive | semantic | structural
+  chunk_size: 600
+  chunk_overlap: 60
+
+retrieval:
+  top_k: 5
+  score_threshold: 0.3
+  collection_name: "ocpp_spec"
+
+embeddings:
+  model: "all-MiniLM-L6-v2"
+
+llm:
+  provider: "krutrim"
+  model: "DeepSeek-R1-Llama-70B"  # DeepSeek-R1 distilled on Llama-70B via Krutrim
+  api_base: "https://cloud.olakrutrim.com/v1"
+  temperature: 0.1
+  max_tokens: 2048
+
+memory:
+  enabled: true
+  max_history_turns: 6
+
+app:
+  title: "OCPP 1.6 J Assistant"
+  show_sources: true            # Show retrieved chunks below each answer

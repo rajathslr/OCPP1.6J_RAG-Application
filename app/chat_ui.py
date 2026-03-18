@@ -113,21 +113,39 @@ st.markdown(
         -webkit-text-fill-color: #f1f5f9 !important;
     }
 
-    /* Chat message inner text — all variants */
-    [data-testid="stChatMessage"] *,
+    /* Chat message inner text — specific variants so we don't break code blocks */
     [data-testid="stChatMessage"] p,
-    [data-testid="stChatMessage"] span,
     [data-testid="stChatMessage"] li,
     [data-testid="stChatMessage"] ol,
     [data-testid="stChatMessage"] ul,
     [data-testid="stChatMessage"] h1,
     [data-testid="stChatMessage"] h2,
     [data-testid="stChatMessage"] h3,
-    [data-testid="stChatMessage"] code,
-    [data-testid="stChatMessage"] pre,
     [data-testid="stChatMessage"] strong,
     [data-testid="stChatMessage"] em {
         color: #f1f5f9 !important;
+    }
+
+    /* Explicit Dark Theme for Code Blocks */
+    [data-testid="stChatMessage"] pre {
+        background-color: #151520 !important; /* Dark background */
+        border: 1px solid rgba(129, 140, 248, 0.3) !important;
+        border-radius: 8px !important;
+    }
+
+    /* Syntax higlight text colors inside pre */
+    [data-testid="stChatMessage"] pre code {
+        color: #f1f5f9 !important; /* Readable base color */
+        background-color: transparent !important; 
+    }
+
+    /* Inline code blocks */
+    [data-testid="stChatMessage"] p code, 
+    [data-testid="stChatMessage"] li code {
+        color: #818cf8 !important; /* Accent color for inline code */
+        background-color: rgba(255, 255, 255, 0.1) !important;
+        border-radius: 4px !important;
+        padding: 0.15rem 0.3rem !important;
     }
 
     /* Markdown content in main area */

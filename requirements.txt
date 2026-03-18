@@ -8,6 +8,7 @@ PyMuPDF>=1.23.0
 
 # Embeddings (local)
 sentence-transformers>=2.6.0
+einops>=0.7.0
 
 # Vector DB
 chromadb==0.6.3

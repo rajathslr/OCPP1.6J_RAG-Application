@@ -8,11 +8,11 @@ chunking:
 
 retrieval:
   top_k: 5
-  score_threshold: 0.3
-  collection_name: "ocpp_spec"
+  score_threshold: 0.60
+  collection_name: "ocpp_spec_jina"
 
 embeddings:
-  model: "all-MiniLM-L6-v2"
+  model: "jinaai/jina-embeddings-v2-base-en"
 
 llm:
   provider: "krutrim"
